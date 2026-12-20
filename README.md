@@ -6,7 +6,7 @@ The goal is simple: keep common banking stuff (auth, networking, local DB, share
 
 ## Demo
 
-<video src="docs/demo.mp4" controls width="320"></video>
+https://github.com/user-attachments/assets/22978151-bd9c-48d3-baf9-a5137cd3ad01
 
 ## Architecture
 
